@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desafio Finep: Você Conhece a Inovação Brasileira?</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TELA INICIAL -->
+    <div id="telaInicial">
+
+        <img src="imagens/logo.png" alt="Logo Finep" class="logo">
+
+        <h1>Bem-vindo ao Quiz de Inovação da Finep!</h1>
+
+        <h3>
+            Participe respondendo às perguntas e concorra a brindes exclusivos!
+        </h3>
+
+        <button id="btnIniciar" onclick="iniciarQuiz()">
+            INICIAR
+        </button>
+
+    </div>
+
+    <!-- TELA INSTAGRAM -->
+    <div id="telaInstagram" style="display:none;">
+
+        <img src="imagens/logo.png" alt="Logo Finep" class="logo">
+
+        <h2>
+            Antes de começar, siga a Finep<br>
+            no Instagram e esteja sempre<br>
+            por dentro das nossas novidades!
+        </h2>
+
+        <img src="imagens/qrcode.png" alt="QR Code" class="qrCode">
+
+        <h2>Boa sorte!</h2>
+
+        <button id="btnJogar" onclick="comecarQuiz()">
+            JOGAR
+        </button>
+
+    </div>
+
+    <!-- QUIZ -->
+    <div id="quiz" style="display:none;">
+
+        <img src="imagens/logo.png" alt="Logo Finep" class="logo">
+
+        <h1>Desafio Finep: Você Conhece a Inovação Brasileira?</h1>
+
+        <h3>
+            Acerte 3 perguntas sobre Ciência, Tecnologia e Inovação e ganhe um brinde!
+        </h3>
+
+        <h2 id="pergunta"></h2>
+
+        <img id="imagemPergunta" width="300">
+
+        <div id="alternativas"></div>
+
+        <p id="resultado"></p>
+
+    </div>
+<audio id="somVitoria" src="sons/aplausos.mp3"></audio>
+<audio id="somDerrota" src="sons/fiasco.mp3"></audio>
+
+<script src="script.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
